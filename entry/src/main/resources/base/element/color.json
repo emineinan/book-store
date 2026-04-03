@@ -15,6 +15,10 @@
     {
       "name": "gray",
       "value": "#FF757272"
+    },
+    {
+      "name": "blue",
+      "value": "#FF3B82F6"
     }
   ]
 }

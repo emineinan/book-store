@@ -63,6 +63,26 @@
     {
       "name": "url",
       "value": ".com/books/v1/volumes?q=apivolumes?q=api&fields=items(volumeInfo/title,volumeInfo/pageCount,volumeInfo/imageLinks/smallThumbnail,volumeInfo/description,volumeInfo/categories)"
+    },
+    {
+      "name": "vibrate",
+      "value": "To provide haptic feedback during interactions."
+    },
+    {
+      "name": "accelerometer",
+      "value": "To detect shake gestures for book discovery."
+    },
+    {
+      "name": "start_reading",
+      "value": "Start Reading"
+    },
+    {
+      "name": "reading_timer_started",
+      "value": "Reading goal set for 15s (Demo)!"
+    },
+    {
+      "name": "reading_goal_reached",
+      "value": "Goal reached! Time to take a break."
     }
   ]
 }

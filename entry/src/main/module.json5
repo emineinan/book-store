@@ -48,8 +48,16 @@
     ],
     "requestPermissions": [
       {
-        "name" : "ohos.permission.INTERNET",
+        "name": "ohos.permission.INTERNET",
         "reason": "$string:internet"
+      },
+      {
+        "name": "ohos.permission.VIBRATE",
+        "reason": "$string:vibrate"
+      },
+      {
+        "name": "ohos.permission.ACCELEROMETER",
+        "reason": "$string:accelerometer"
       }
     ],
     "routerMap": "$profile:route_map"

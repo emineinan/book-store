@@ -1,3 +1,5 @@
+import { HapticService } from '../utils/HapticService'
+
 @Component
 export struct BookDetailCard {
   @Prop image: string
@@ -31,6 +33,9 @@ export struct BookDetailCard {
       .align(Alignment.Center)
       .scrollBar(BarState.Auto)
       .padding({ bottom: 15 })
+      .onScrollEdge((side: Edge) => {
+        HapticService.triggerFeedback()
+      })
     }
     .alignItems(HorizontalAlign.Center)
     .backgroundColor('#ffd4c890')
